@@ -1,18 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="popoliu (@poliucode) GitHub Profile Hero Banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="popoliu (@poliucode) Animated GitHub Profile Hero Banner">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#131923"/>
       <stop offset="55%" stop-color="#101620"/>
       <stop offset="100%" stop-color="#0D121B"/>
     </linearGradient>
-    <radialGradient id="glow-rose-dark" cx="88%" cy="18%" r="45%">
-      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.14"/>
+    <radialGradient id="glow-rose-dark" cx="86%" cy="20%" r="46%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.17"/>
       <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-blue-dark" cx="70%" cy="88%" r="42%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.13"/>
+    <radialGradient id="glow-blue-dark" cx="68%" cy="86%" r="44%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="shimmer-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#60A5FA" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#FB7185" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </linearGradient>
     <pattern id="dots-dark" width="18" height="18" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.55"/>
     </pattern>
@@ -22,14 +28,108 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+      /* Live status pulse */
       @keyframes pulse {
         0%, 100% { opacity: 0.9; transform: scale(1); }
-        50% { opacity: 0.25; transform: scale(1.65); }
+        50% { opacity: 0.2; transform: scale(1.7); }
       }
       .pulse-ring {
         transform-box: fill-box;
         transform-origin: center;
         animation: pulse 2.6s ease-in-out infinite;
+      }
+
+      /* Scheme 2: Ambient breathing glow + top-edge shimmer */
+      @keyframes ambientRose {
+        0%, 100% { opacity: 0.7; transform: translate(0px, 0px); }
+        50% { opacity: 1; transform: translate(-16px, 10px); }
+      }
+      @keyframes ambientBlue {
+        0%, 100% { opacity: 0.68; transform: translate(0px, 0px); }
+        50% { opacity: 1; transform: translate(16px, -10px); }
+      }
+      @keyframes topShimmer {
+        0% { transform: translateX(-220px); opacity: 0; }
+        8% { opacity: 1; }
+        32% { opacity: 1; }
+        40% { transform: translateX(920px); opacity: 0; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      .glow-rose { animation: ambientRose 10s ease-in-out infinite; }
+      .glow-blue { animation: ambientBlue 12.5s ease-in-out infinite; }
+      .shimmer-beam { animation: topShimmer 7.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+
+      /* Scheme 1: agent.flow live packets, dashed flow and synchronized node glow */
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 10; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line { animation: dashFlow 1.1s linear infinite; }
+
+      @keyframes packet1 {
+        0%, 10% { transform: translateX(0px); opacity: 0; }
+        15% { opacity: 1; }
+        34% { opacity: 1; }
+        39%, 100% { transform: translateX(24px); opacity: 0; }
+      }
+      @keyframes packet2 {
+        0%, 48% { transform: translateX(0px); opacity: 0; }
+        53% { opacity: 1; }
+        72% { opacity: 1; }
+        77%, 100% { transform: translateX(24px); opacity: 0; }
+      }
+      .pkt-1 { animation: packet1 3.6s ease-in-out infinite; }
+      .pkt-2 { animation: packet2 3.6s ease-in-out infinite; }
+
+      @keyframes node1Glow {
+        0%, 22% { opacity: 0.95; }
+        32%, 100% { opacity: 0; }
+      }
+      @keyframes node2Glow {
+        0%, 34% { opacity: 0; }
+        42%, 56% { opacity: 0.95; }
+        68%, 100% { opacity: 0; }
+      }
+      @keyframes node3Glow {
+        0%, 72% { opacity: 0; }
+        80%, 93% { opacity: 0.95; }
+        100% { opacity: 0; }
+      }
+      .n1-glow { animation: node1Glow 3.6s ease-in-out infinite; }
+      .n2-glow { animation: node2Glow 3.6s ease-in-out infinite; }
+      .n3-glow { animation: node3Glow 3.6s ease-in-out infinite; }
+
+      /* Terminal cycling status + blinking cursor */
+      @keyframes msg1 {
+        0%, 29% { opacity: 1; }
+        33%, 96% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes msg2 {
+        0%, 31% { opacity: 0; }
+        35%, 62% { opacity: 1; }
+        66%, 100% { opacity: 0; }
+      }
+      @keyframes msg3 {
+        0%, 64% { opacity: 0; }
+        68%, 95% { opacity: 1; }
+        99%, 100% { opacity: 0; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 0.92; }
+        50%, 100% { opacity: 0.14; }
+      }
+      .term-1 { animation: msg1 9s ease-in-out infinite; }
+      .term-2 { animation: msg2 9s ease-in-out infinite; }
+      .term-3 { animation: msg3 9s ease-in-out infinite; }
+      .cursor { animation: cursorBlink 1.05s steps(1, end) infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring, .glow-rose, .glow-blue, .shimmer-beam,
+        .flow-line, .pkt-1, .pkt-2, .n1-glow, .n2-glow, .n3-glow,
+        .term-1, .term-2, .term-3, .cursor { animation: none !important; }
+        .term-2, .term-3, .pkt-1, .pkt-2 { opacity: 0; }
       }
     </style>
   </defs>
@@ -37,8 +137,10 @@
   <g clip-path="url(#card-clip-dark)">
     <rect x="1" y="1" width="878" height="218" rx="20" fill="url(#bg-dark)"/>
     <rect x="560" y="1" width="319" height="218" fill="url(#dots-dark)"/>
-    <rect x="1" y="1" width="878" height="218" fill="url(#glow-rose-dark)"/>
-    <rect x="1" y="1" width="878" height="218" fill="url(#glow-blue-dark)"/>
+    <rect x="-20" y="-20" width="920" height="260" fill="url(#glow-rose-dark)" class="glow-rose"/>
+    <rect x="-20" y="-20" width="920" height="260" fill="url(#glow-blue-dark)" class="glow-blue"/>
+    <!-- Top-edge Shimmer Beam -->
+    <rect x="0" y="1" width="210" height="2.2" fill="url(#shimmer-dark)" class="shimmer-beam"/>
   </g>
   <rect x="1" y="1" width="878" height="218" rx="20" fill="none" stroke="#242E3E" stroke-width="1"/>
 
@@ -75,7 +177,7 @@
   <rect x="472" y="174" width="96" height="26" rx="8" fill="#1A2332" stroke="#283548" stroke-width="1"/>
   <text x="520" y="191" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#CBD5E1">Open Source</text>
 
-  <!-- Right Minimalist Bento Orchestration Graphic -->
+  <!-- Right Minimalist Bento Orchestration Graphic (Animated) -->
   <rect x="616" y="68" width="228" height="132" rx="14" fill="#141C27" stroke="#243041" stroke-width="1"/>
   <!-- Mini Window Header -->
   <circle cx="632" cy="84" r="3" fill="#FB7185" opacity="0.85"/>
@@ -84,22 +186,38 @@
   <text x="830" y="88" text-anchor="end" class="mono" font-size="10" fill="#64748B">agent.flow</text>
   <line x1="617" y1="98" x2="843" y2="98" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Flow Connectors -->
-  <path d="M684 134 L708 134" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <path d="M754 134 L778 134" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <!-- Animated Dashed Flow Connectors -->
+  <path d="M684 134 L708 134" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2" class="flow-line"/>
+  <path d="M754 134 L778 134" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2" class="flow-line"/>
+
+  <!-- Traveling Data Packets -->
+  <g class="pkt-1">
+    <circle cx="684" cy="134" r="5" fill="#60A5FA" opacity="0.28"/>
+    <circle cx="684" cy="134" r="2.4" fill="#93C5FD"/>
+  </g>
+  <g class="pkt-2">
+    <circle cx="754" cy="134" r="5" fill="#FB7185" opacity="0.28"/>
+    <circle cx="754" cy="134" r="2.4" fill="#FDA4AF"/>
+  </g>
 
   <!-- Node 1: Agent -->
   <rect x="632" y="114" width="52" height="40" rx="10" fill="#172554" fill-opacity="0.65" stroke="#1D4ED8" stroke-width="1"/>
+  <rect x="632" y="114" width="52" height="40" rx="10" fill="none" stroke="#60A5FA" stroke-width="1.6" class="n1-glow"/>
   <text x="658" y="138" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#93C5FD">Agent</text>
 
   <!-- Node 2: MCP -->
   <rect x="708" y="114" width="46" height="40" rx="10" fill="#4C0519" fill-opacity="0.65" stroke="#BE123C" stroke-width="1"/>
+  <rect x="708" y="114" width="46" height="40" rx="10" fill="none" stroke="#FB7185" stroke-width="1.6" class="n2-glow"/>
   <text x="731" y="138" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#FDA4AF">MCP</text>
 
   <!-- Node 3: Apps -->
   <rect x="778" y="114" width="50" height="40" rx="10" fill="#064E3B" fill-opacity="0.65" stroke="#059669" stroke-width="1"/>
+  <rect x="778" y="114" width="50" height="40" rx="10" fill="none" stroke="#34D399" stroke-width="1.6" class="n3-glow"/>
   <text x="803" y="138" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#6EE7B7">Apps</text>
 
-  <!-- Mini Footer Line -->
-  <text x="632" y="182" class="mono" font-size="10.5" fill="#94A3B8">&gt; status: shipping &amp; learning</text>
+  <!-- Cycling Terminal Status + Blinking Cursor (all 25 monospace chars) -->
+  <text x="632" y="182" class="mono term-1" font-size="10.2" fill="#94A3B8">&gt; orchestrating codex mcp</text>
+  <text x="632" y="182" class="mono term-2" font-size="10.2" fill="#94A3B8">&gt; shipping harness plugin</text>
+  <text x="632" y="182" class="mono term-3" font-size="10.2" fill="#94A3B8">&gt; building open-source ai</text>
+  <rect x="778" y="173" width="5.5" height="11" rx="1.2" fill="#60A5FA" class="cursor"/>
 </svg>

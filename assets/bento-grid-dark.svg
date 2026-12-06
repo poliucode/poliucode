@@ -1,8 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="popoliu Focus Areas, Tech Stack and Current Status">
   <defs>
+    <linearGradient id="tile-face-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221D29"/>
+      <stop offset="100%" stop-color="#1A1520"/>
+    </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .tile-char { font-family: 'STKaiti', 'KaiTi', 'Songti SC', 'SimSun', Georgia, serif; }
+
+      /* Scheme 4: Floating auspicious 發 mahjong charm + gentle sparkles */
+      @keyframes floatCharm {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4.5px); }
+      }
+      @keyframes shadowBreath {
+        0%, 100% { transform: scaleX(1); opacity: 0.45; }
+        50% { transform: scaleX(0.76); opacity: 0.2; }
+      }
+      @keyframes twinkleA {
+        0%, 100% { opacity: 0.25; transform: scale(0.75); }
+        50% { opacity: 1; transform: scale(1.14); }
+      }
+      @keyframes twinkleB {
+        0%, 100% { opacity: 0.95; transform: scale(1.05); }
+        50% { opacity: 0.2; transform: scale(0.7); }
+      }
+      .charm-float { animation: floatCharm 3.4s ease-in-out infinite; }
+      .charm-shadow {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: shadowBreath 3.4s ease-in-out infinite;
+      }
+      .spark-a {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: twinkleA 2.4s ease-in-out infinite;
+      }
+      .spark-b {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: twinkleB 3.1s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .charm-float, .charm-shadow, .spark-a, .spark-b { animation: none !important; }
+      }
     </style>
   </defs>
 
@@ -71,10 +114,29 @@
   <circle cx="753" cy="106" r="3.5" fill="#FB923C"/>
   <text x="764" y="110" class="sans" font-size="12" font-weight="500" fill="#E2E8F0">Git &amp; Actions</text>
 
-  <!-- Right Bottom Bento Tile: Now -->
+  <!-- Right Bottom Bento Tile: Now + Floating Auspicious 發 Charm -->
   <rect x="447" y="149" width="432" height="86" rx="18" fill="#111722" stroke="#242E3E" stroke-width="1"/>
-  <text x="471" y="175" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#64748B">CURRENTLY · 近期动态</text>
-  <circle cx="851" cy="171" r="3.5" fill="#34D399"/>
-  <text x="471" y="198" class="sans" font-size="12.5" font-weight="500" fill="#E2E8F0">Iterating on antigravity-codex-mcp &amp; AI dev workflows</text>
+  <circle cx="475" cy="171" r="3.5" fill="#34D399"/>
+  <text x="486" y="175" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#64748B">CURRENTLY · 近期动态</text>
+  <text x="471" y="198" class="sans" font-size="12.5" font-weight="500" fill="#E2E8F0">Iterating on antigravity-codex-mcp &amp; AI tools</text>
   <text x="471" y="218" class="sans" font-size="12" fill="#94A3B8">持续打磨开源 MCP 工具链 · 欢迎 Issue / PR 与交流</text>
+
+  <!-- Scheme 4 Easter Egg: Floating Minimalist 發 Mahjong Tile (echoing avatar) -->
+  <g aria-label="Lucky charm">
+    <ellipse cx="831" cy="222" rx="14" ry="2.6" fill="#000000" class="charm-shadow"/>
+    <g class="charm-float">
+      <!-- Tile 3D rose rim -->
+      <rect x="812" y="170" width="38" height="46" rx="8" fill="#BE123C"/>
+      <!-- Tile dark obsidian-gold face -->
+      <rect x="812" y="167" width="38" height="45" rx="8" fill="url(#tile-face-dark)" stroke="#F59E0B" stroke-opacity="0.72" stroke-width="1.2"/>
+      <!-- Inner hairline frame -->
+      <rect x="816" y="171" width="30" height="37" rx="5" fill="none" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="1"/>
+      <!-- Character 發 -->
+      <text x="831" y="198" text-anchor="middle" class="tile-char" font-size="22" font-weight="700" fill="#FEF3C7">發</text>
+    </g>
+    <!-- Twinkling 4-point sparkles -->
+    <path d="M803 166 L804.6 170.4 L809 172 L804.6 173.6 L803 178 L801.4 173.6 L797 172 L801.4 170.4 Z" fill="#FBBF24" class="spark-a"/>
+    <path d="M859 162 L860.2 165.3 L863.5 166.5 L860.2 167.7 L859 171 L857.8 167.7 L854.5 166.5 L857.8 165.3 Z" fill="#FB7185" class="spark-b"/>
+    <circle cx="858" cy="206" r="1.8" fill="#FBBF24" class="spark-a"/>
+  </g>
 </svg>
