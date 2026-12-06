@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="popoliu Focus Areas, Tech Stack and Current Status">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Left Bento Tile: Focus Areas -->
+  <rect x="1" y="1" width="430" height="234" rx="18" fill="#FAFAFC" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="24" y="30" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#71717A">FOCUS · 专注方向</text>
+  <line x1="24" y1="43" x2="407" y2="43" stroke="#ECECF0" stroke-width="1"/>
+
+  <!-- Focus Item 1 -->
+  <rect x="24" y="58" width="36" height="36" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <circle cx="42" cy="76" r="4" fill="none" stroke="#2563EB" stroke-width="1.6"/>
+  <path d="M42 66v6M42 80v6M32 76h6M46 76h6" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="72" y="73" class="sans" font-size="13.5" font-weight="600" fill="#18181B">AI Agent &amp; MCP Tooling</text>
+  <text x="72" y="92" class="sans" font-size="12" fill="#71717A">本地 MCP 服务、多智能体编排与实时监控</text>
+
+  <!-- Focus Item 2 -->
+  <rect x="24" y="114" width="36" height="36" rx="10" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1"/>
+  <rect x="33" y="123" width="18" height="14" rx="2.5" fill="none" stroke="#E11D48" stroke-width="1.6"/>
+  <line x1="33" y1="128" x2="51" y2="128" stroke="#E11D48" stroke-width="1.4"/>
+  <line x1="39" y1="141" x2="45" y2="141" stroke="#E11D48" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="72" y="129" class="sans" font-size="13.5" font-weight="600" fill="#18181B">Desktop Apps &amp; Extensions</text>
+  <text x="72" y="148" class="sans" font-size="12" fill="#71717A">Electron 桌面端应用与 DeepSeek Harness 插件</text>
+
+  <!-- Focus Item 3 -->
+  <rect x="24" y="170" width="36" height="36" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <path d="M35 184l4 4-4 4M42 192h6" fill="none" stroke="#059669" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="185" class="sans" font-size="13.5" font-weight="600" fill="#18181B">Local-First Dev Utilities</text>
+  <text x="72" y="204" class="sans" font-size="12" fill="#71717A">实用效率工具、媒体本地处理与工作流自动化</text>
+
+  <!-- Right Top Bento Tile: Tech Stack -->
+  <rect x="447" y="1" width="432" height="132" rx="18" fill="#FAFAFC" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="471" y="30" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#71717A">TECH STACK · 核心技术栈</text>
+  <line x1="471" y1="43" x2="855" y2="43" stroke="#ECECF0" stroke-width="1"/>
+
+  <!-- Stack Row 1 -->
+  <rect x="471" y="56" width="88" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="485" cy="70" r="3.5" fill="#3572A5"/>
+  <text x="496" y="74" class="sans" font-size="12" font-weight="500" fill="#27272A">Python</text>
+
+  <rect x="567" y="56" width="108" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="581" cy="70" r="3.5" fill="#3178C6"/>
+  <text x="592" y="74" class="sans" font-size="12" font-weight="500" fill="#27272A">TypeScript</text>
+
+  <rect x="683" y="56" width="80" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="697" cy="70" r="3.5" fill="#06B6D4"/>
+  <text x="708" y="74" class="sans" font-size="12" font-weight="500" fill="#27272A">React</text>
+
+  <rect x="771" y="56" width="84" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="785" cy="70" r="3.5" fill="#47848F"/>
+  <text x="796" y="74" class="sans" font-size="12" font-weight="500" fill="#27272A">Electron</text>
+
+  <!-- Stack Row 2 -->
+  <rect x="471" y="92" width="88" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="485" cy="106" r="3.5" fill="#339933"/>
+  <text x="496" y="110" class="sans" font-size="12" font-weight="500" fill="#27272A">Node.js</text>
+
+  <rect x="567" y="92" width="74" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="581" cy="106" r="3.5" fill="#E11D48"/>
+  <text x="592" y="110" class="sans" font-size="12" font-weight="500" fill="#27272A">MCP</text>
+
+  <rect x="649" y="92" width="82" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="663" cy="106" r="3.5" fill="#8B5CF6"/>
+  <text x="674" y="110" class="sans" font-size="12" font-weight="500" fill="#27272A">Cordis</text>
+
+  <rect x="739" y="92" width="116" height="28" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="753" cy="106" r="3.5" fill="#F05032"/>
+  <text x="764" y="110" class="sans" font-size="12" font-weight="500" fill="#27272A">Git &amp; Actions</text>
+
+  <!-- Right Bottom Bento Tile: Now -->
+  <rect x="447" y="149" width="432" height="86" rx="18" fill="#FAFAFC" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="471" y="175" class="mono" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#71717A">CURRENTLY · 近期动态</text>
+  <circle cx="851" cy="171" r="3.5" fill="#10B981"/>
+  <text x="471" y="198" class="sans" font-size="12.5" font-weight="500" fill="#27272A">Iterating on antigravity-codex-mcp &amp; AI dev workflows</text>
+  <text x="471" y="218" class="sans" font-size="12" fill="#71717A">持续打磨开源 MCP 工具链 · 欢迎 Issue / PR 与交流</text>
+</svg>
