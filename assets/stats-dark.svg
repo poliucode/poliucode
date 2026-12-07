@@ -16,15 +16,15 @@
 
   <rect x="24" y="56" width="98" height="82" rx="12" fill="#17202E" stroke="#283548" stroke-width="1"/>
   <circle cx="40" cy="74" r="3.5" fill="#FB7185"/>
-  <text x="38" y="106" class="sans" font-size="24" font-weight="700" fill="#F8FAFC">89</text>
+  <text x="38" y="106" class="sans" font-size="24" font-weight="700" fill="#F8FAFC">101</text>
   <text x="38" y="126" class="sans" font-size="11" font-weight="500" fill="#64748B">Stars · 获赞</text>
   <rect x="132" y="56" width="98" height="82" rx="12" fill="#17202E" stroke="#283548" stroke-width="1"/>
   <circle cx="148" cy="74" r="3.5" fill="#60A5FA"/>
-  <text x="146" y="106" class="sans" font-size="24" font-weight="700" fill="#F8FAFC">12</text>
+  <text x="146" y="106" class="sans" font-size="24" font-weight="700" fill="#F8FAFC">14</text>
   <text x="146" y="126" class="sans" font-size="11" font-weight="500" fill="#64748B">Forks · 复刻</text>
   <rect x="240" y="56" width="98" height="82" rx="12" fill="#17202E" stroke="#283548" stroke-width="1"/>
   <circle cx="256" cy="74" r="3.5" fill="#34D399"/>
-  <text x="254" y="106" class="sans" font-size="24" font-weight="700" fill="#F8FAFC">4</text>
+  <text x="254" y="106" class="sans" font-size="24" font-weight="700" fill="#F8FAFC">6</text>
   <text x="254" y="126" class="sans" font-size="11" font-weight="500" fill="#64748B">Repos · 仓库</text>
   <rect x="348" y="56" width="98" height="82" rx="12" fill="#17202E" stroke="#283548" stroke-width="1"/>
   <circle cx="364" cy="74" r="3.5" fill="#A78BFA"/>
@@ -40,24 +40,24 @@
 
   <rect x="509" y="60" width="346" height="10" rx="5" fill="#1E293B"/>
   <g clip-path="url(#lang-bar-clip-dark)">
-    <rect x="509.00" y="60" width="171.02" height="10" fill="#3B82F6"/>
-    <rect x="682.02" y="60" width="142.41" height="10" fill="#60A5FA"/>
-    <rect x="826.44" y="60" width="18.55" height="10" fill="#FACC15"/>
-    <rect x="846.98" y="60" width="8.02" height="10" fill="#64748B"/>
+    <rect x="509.00" y="60" width="189.92" height="10" fill="#3B82F6"/>
+    <rect x="700.92" y="60" width="124.08" height="10" fill="#60A5FA"/>
+    <rect x="826.99" y="60" width="17.56" height="10" fill="#FACC15"/>
+    <rect x="846.55" y="60" width="8.45" height="10" fill="#64748B"/>
   </g>
 
   <circle cx="514" cy="94" r="4" fill="#3B82F6"/>
   <text x="525" y="98" class="sans" font-size="12" font-weight="500" fill="#CBD5E1">TypeScript</text>
-  <text x="671" y="98" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">50.3%</text>
+  <text x="671" y="98" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">55.9%</text>
   <circle cx="694" cy="94" r="4" fill="#60A5FA"/>
   <text x="705" y="98" class="sans" font-size="12" font-weight="500" fill="#CBD5E1">Python</text>
-  <text x="851" y="98" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">41.9%</text>
+  <text x="851" y="98" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">36.5%</text>
   <circle cx="514" cy="122" r="4" fill="#FACC15"/>
   <text x="525" y="126" class="sans" font-size="12" font-weight="500" fill="#CBD5E1">JavaScript</text>
-  <text x="671" y="126" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">5.5%</text>
+  <text x="671" y="126" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">5.2%</text>
   <circle cx="694" cy="122" r="4" fill="#64748B"/>
   <text x="705" y="126" class="sans" font-size="12" font-weight="500" fill="#CBD5E1">Other</text>
-  <text x="851" y="126" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">2.4%</text>
+  <text x="851" y="126" text-anchor="end" class="mono" font-size="11.5" fill="#64748B">2.5%</text>
 
   <text x="509" y="159" class="mono" font-size="10.5" fill="#64748B">Calculated by code volume across owned repos</text>
 </svg>
